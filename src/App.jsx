@@ -27,10 +27,9 @@ function App() {
           <h1>Hi, I'm Kien.</h1>
 
           <p>
-            I have completed my Bachelor of Science (Honours)
-            in Computer Science coursework, specialising in
-            Web and Mobile Development, and am currently
-            awaiting my final results.
+            I completed my Bachelor of Science (Honours) in Computer Science, 
+            specialising in Web and Mobile Development, 
+            and was awarded Second Class Honours (Upper Division).
           </p>
 
           <p>
@@ -64,6 +63,48 @@ function App() {
           <h2>Featured Projects</h2>
 
           <div className="project-grid">
+
+            <article className="project-card">
+              <div className="project-web-preview">
+                <a href="/projects/preview5.png" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="/projects/preview5.png"
+                    alt="NextTrack music recommendation interface"
+                    loading="lazy"
+                  />
+                </a>
+              </div>
+
+              <div className="project-content">
+                <h3>NextTrack – Music Recommendation API</h3>
+
+                <p>
+                  A REST API that recommends songs from artist, genre, language
+                  and title inputs using MusicBrainz and Last.fm data, without
+                  storing any user history. A two-stage ranking pipeline improved
+                  metadata match from about 84% to 96% over a baseline, and results
+                  were evaluated with 13 users.
+                </p>
+
+                <div className="project-tags">
+                  <span>Python</span>
+                  <span>Django REST Framework</span>
+                  <span>JavaScript</span>
+                  <span>MusicBrainz</span>
+                  <span>Last.fm</span>
+                </div>
+
+                <div className="project-links">
+                  <a
+                    href="https://github.com/OkJamesNotOk/CM3070-Final-Project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View on GitHub ↗
+                  </a>
+                </div>
+              </div>
+            </article>
 
             <article className="project-card">
 
@@ -138,15 +179,17 @@ function App() {
                 <h3>Personal Audio Player</h3>
 
                 <p>
-                  A desktop audio player developed using C++ and JUCE.
-                  Originally an academic project, it was later
-                  redesigned and improved for personal use, focusing
-                  on music playback, playlist management and stability.
+                  A desktop audio player built with C++ and JUCE, redesigned from a
+                  DJ-style app for everyday playback and playlist management. FFmpeg
+                  integration adds support for more formats, including audio from MP4
+                  files, and a settings page offers auto-play, a separate playlist
+                  window and a volume limiter.
                 </p>
 
                 <div className="project-tags">
                   <span>C++</span>
                   <span>JUCE</span>
+                  <span>FFmpeg</span>
                   <span>Desktop Application</span>
                 </div>
 
@@ -156,7 +199,7 @@ function App() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    GitHub Profile ↗
+                    View on GitHub ↗
                   </a>
                 </div>
               </div>
@@ -173,14 +216,14 @@ function App() {
                 >
                   <img
                     src="/projects/preview4.png"
-                    alt="Event Organiser web application interface"
+                    alt="Event Manager web application interface"
                     loading="lazy"
                   />
                 </a>
               </div>
 
               <div className="project-content">
-                <h3>Event Organiser Web App</h3>
+                <h3>Event Manager Web App</h3>
 
                 <p>
                   A web-based event management application
@@ -202,11 +245,30 @@ function App() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    GitHub Profile ↗
+                    View on GitHub ↗
                   </a>
                 </div>
               </div>
 
+            </article>
+
+            <article className="project-card">
+              <div className="project-content">
+                <h3>Windows App Switcher</h3>
+
+                <p>
+                  A personal-use Windows utility for switching between open
+                  applications, built in Rust. Currently in development, with
+                  remote switching from a tablet and mouse gestures for running
+                  commands planned.
+                </p>
+
+                <div className="project-tags">
+                  <span>Rust</span>
+                  <span>Windows</span>
+                  <span>In Progress</span>
+                </div>
+              </div>
             </article>
 
           </div>
@@ -226,9 +288,10 @@ function App() {
               <h4>LINX Singapore Pte Ltd</h4>
 
               <p>
-                Developed and troubleshot a C# application
-                using Visual Studio and HALCON for machine
-                vision and image analysis tasks.
+                Built SmartTrain 2.0, a C# and HALCON desktop application for
+                labelling images and training classification, object detection
+                and segmentation models, including a live labelling feature
+                and an installer.
               </p>
 
               <p>
@@ -269,17 +332,14 @@ function App() {
                 <span>Oct 2023 – Sep 2026</span>
               </div>
 
-              <h4>
-                University of London |
-                Singapore Institute of Management
-              </h4>
+              <h4>University of London – SIM Global Education</h4>
 
               <p>
                 Specialisation: Web and Mobile Development
               </p>
 
               <p>
-                Coursework completed, awaiting final results.
+                Awarded Second Class Honours (Upper Division).
               </p>
             </article>
 
@@ -316,6 +376,7 @@ function App() {
                 <span>C++</span>
                 <span>C#</span>
                 <span>SQL</span>
+                <span>Rust</span>
               </div>
             </div>
 
@@ -324,8 +385,9 @@ function App() {
               <div className="skill-list">
                 <span>React</span>
                 <span>React Native</span>
-                <span>Django</span>
-                <span>Vue.js</span>
+                <span>Django REST Framework</span>
+                <span>Express</span>
+                <span>Firebase</span>
                 <span>Bootstrap</span>
                 <span>JUCE</span>
                 <span>p5.js</span>
