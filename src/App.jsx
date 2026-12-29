@@ -160,6 +160,61 @@ function App() {
             </article>
 
             <article className="project-card">
+              <div className="project-web-preview">
+                <a href="/projects/preview6.png" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="/projects/preview6.png"
+                    alt="eLearning web app course page"
+                    loading="lazy"
+                  />
+                </a>
+              </div>
+
+              <div className="project-content">
+                <h3>eLearning Web App</h3>
+
+                <p>
+                  A Django web app where teachers create courses, upload materials and
+                  review submissions, while students enrol, submit work and chat in
+                  real time. Includes a REST API with role-based permissions and
+                  automatic notifications, covered by 32 passing tests.
+                </p>
+
+                <p>
+                  <small>
+                    The demo may take up to a minute to start. Log in as student1 /
+                    pass123 or teacher1 / pass123. Data resets when the server restarts.
+                  </small>
+                </p>
+
+                <div className="project-tags">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>Django REST Framework</span>
+                  <span>WebSockets</span>
+                  <span>Render</span>
+                </div>
+
+                <div className="project-links">
+                  <a
+                    href="https://elearnapp-3bj3.onrender.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                  <a
+                    href="https://github.com/OkJamesNotOk/eLearnApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View on GitHub ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article className="project-card">
 
               <div className="project-desktop-preview">
                 <a
