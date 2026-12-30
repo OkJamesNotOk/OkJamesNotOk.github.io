@@ -182,8 +182,10 @@ function App() {
 
                 <p>
                   <small>
-                    The demo may take up to a minute to start. Log in as student1 /
-                    pass123 or teacher1 / pass123. Data resets when the server restarts.
+                    The demo may take up to a minute to start. Demo logins (username / password):{" "}
+                    <code>student1</code> / <code>pass123.</code> or{" "}
+                    <code>teacher1</code> / <code>pass123.</code> (the full stop is part of the
+                    password). Data resets when the server restarts.
                   </small>
                 </p>
 
